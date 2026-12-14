@@ -1,0 +1,5 @@
+pymupdf
+arxiv
+requests
+sentence-transformers
+chromadb
