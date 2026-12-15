@@ -3,3 +3,5 @@ arxiv
 requests
 sentence-transformers
 chromadb
+openai
+python-dotenv
